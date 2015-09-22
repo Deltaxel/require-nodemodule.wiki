@@ -12,6 +12,10 @@ Concerning the configuration system:
 - json config file (later)
 
 Concerning the require system:
-- async support
+- asynchronous support
 - error messages improvement
 - recursive module searching using package.json (later)
+
+Miscellaneous:
+- add examples
+- minified version (later)
