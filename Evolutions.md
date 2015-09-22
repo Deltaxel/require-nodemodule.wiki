@@ -1,4 +1,4 @@
-This library might improve little by little.
+This library might improve little by little.  
 The development is based on "what I need now has the top priority".
 
 Concerning the basic node modules, the followings might change in a nearby future:
